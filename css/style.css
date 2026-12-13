@@ -134,3 +134,27 @@ fieldset { display: flex; gap: var(--gap); padding: 0.6rem; border: 1px solid #5
 .inline { display: flex; align-items: center; gap: 0.5rem; }
 .pw-row { display: flex; gap: 0.5rem; }
 .toggle-pw { padding: 0 1rem; border: 1px solid var(--accent); border-radius: 4px; background: #0f0f0f; color: var(--accent); cursor: pointer; }
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 1.2rem 2rem;
+  background: var(--ink);
+  border-top: 1px solid var(--line);
+  color: #b5b5b5;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .site-header { flex-direction: column; gap: 0.8rem; padding: 1rem; }
+  .menu { flex-wrap: wrap; justify-content: center; }
+  .content { padding: 1.2rem; }
+  .sidebar { margin: 1.2rem; }
+  .slide h1, .slide h2 { font-size: 1.8rem; }
+}
+@media (max-width: 480px) {
+  .site-footer { flex-direction: column; text-align: center; }
+  .slide { min-height: 260px; padding: 2rem 1rem; }
+}
