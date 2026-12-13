@@ -1,0 +1,22 @@
+:root {
+  --ink: #0a0a0a;
+  --paper: #121212;
+  --accent: #c9a24b;
+  --signal: #c9a24b;
+  --gap: 1.25rem;
+  --text: #ececec;
+  --card: #1c1c1c;
+  --line: #2c2c2c;
+}
+*{ box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: var(--text);
+  background: var(--paper);
+  line-height: 1.6;
+}
+a { color: var(--accent); }
+main { flex: 1; display: flex; flex-direction: column; }
