@@ -14,3 +14,14 @@ function show(index) {
     dots[i].classList.toggle("on", i === current);
   });
 }
+
+function restart() {
+  clearInterval(timer);
+  timer = setInterval(function () { show(current + 1); }, 5000);
+}
+
+
+document.getElementById("next").addEventListener("click", function () {
+  show(current + 1);
+  restart();
+});
