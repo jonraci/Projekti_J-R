@@ -25,3 +25,13 @@ document.getElementById("next").addEventListener("click", function () {
   show(current + 1);
   restart();
 });
+
+
+document.getElementById("prev").addEventListener("click", function () {
+  show(current - 1);
+  restart();
+});
+
+
+show(0);
+restart();
